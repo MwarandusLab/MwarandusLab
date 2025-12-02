@@ -64,7 +64,7 @@
 <div style="display: flex; justify-content: space-between;">
   <p style="text-align: center;">  ✨ Videos of Some the Projects are available at: <a href="https://www.facebook.com/profile.php?id=100066930931043"> Here📻</a></p>
 </div>
-<p>✨Contact us via: <a href="mailto:info@mwaranduslab.com">info@mwaranduslab.com</a></p>
+<p>✨Contact us via: <a href="mailto:mwaranduslab@gmail.com">mwaranduslab@gmail.com</a></p>
 <p>✨Visit Our Website: <a href="http://www.mwarandusLab.com" target="_blank">Comming Soon</a></p>
 
 <a href="https://u8views.com/github/MwarandusLab"><img src="https://u8views.com/api/v1/github/profiles/122610523/views/day-week-month-total-count.svg"></a>
@@ -89,6 +89,8 @@
 ![MwarandusLab's GitHub stats](https://github-readme-stats.vercel.app/api?username=MwarandusLab&count_private=true&theme=synthwave&show_icons=true,prs_merged_percentage)
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MwarandusLab&langs_count=8&theme=synthwave)](https://github.com/anuraghazra/github-readme-stats)
+
+![MwarandusLab's GitHub stats](https://github-readme-stats.vercel.app/api?username=MwarandusLab&commits_year=2025)
 
 <h3 align="left">Let's Connect :handshake:</h3>
 <div align="left">
