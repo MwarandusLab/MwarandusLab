@@ -53,10 +53,10 @@
     </tr>
     <tr>
       <td style="text-align: left;">1. Business Management Software for Kenyan and Africa at large</td>
-      <td style="text-align: left;">1. Laser CNC Machine</td>
+      <td style="text-align: left;">1. Staying Updated with AI Trends</td>
     </tr>
     <tr>
-      <td style="text-align: left;">2. Staying Updated with AI Trends </td>
+      <td style="text-align: left;">2. Laser CNC Machine</td>
       <td style="text-align: left;">2. Build Solution for Kenyans and Africa at Large</td>
     </tr>
   </table>
