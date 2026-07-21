@@ -65,7 +65,7 @@
   <p style="text-align: center;">  ✨ Videos of Some the Projects are available at: <a href="https://www.facebook.com/profile.php?id=100066930931043"> Here📻</a></p>
 </div>
 <p>✨Contact us via: <a href="mailto:info@mwaranduslabs.com">info@mwaranduslabs.com</a></p>
-<p>✨Visit Our Website: <a href="https://www.mwaranduslabs.com" target="_blank">Website</a></p>
+<p>✨Visit Our Website: <a href="https://www.mwaranduslabs.com" target="_blank">Click</a></p>
 
 <a href="https://u8views.com/github/MwarandusLab"><img src="https://u8views.com/api/v1/github/profiles/122610523/views/day-week-month-total-count.svg"></a>
 ### Technologies We have worked with in Hardware
