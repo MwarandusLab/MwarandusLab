@@ -49,15 +49,15 @@
   <table align="left" style="width: 100%;">
     <tr>
       <th>🔭 We are Currently Working on</th>
-      <th>🌱 We are currently Learning</th>
+      <th>🌱 We are currently Upto</th>
     </tr>
     <tr>
-      <td style="text-align: left;">1. Building MwarandusLab Website</td>
-      <td style="text-align: left;">1. Reverse Proxy with Nginx</td>
+      <td style="text-align: left;">1. Business Management Software for Kenyan and Africa at large</td>
+      <td style="text-align: left;">1. Laser CNC Machine</td>
     </tr>
     <tr>
-      <td style="text-align: left;">2. Building IoT Dashboard </td>
-      <td style="text-align: left;">2. Hosting Websites at Home</td>
+      <td style="text-align: left;">2. Staying Updated with AI Trends </td>
+      <td style="text-align: left;">2. Build Solution for Kenyans and Africa at Large</td>
     </tr>
   </table>
  </div>
