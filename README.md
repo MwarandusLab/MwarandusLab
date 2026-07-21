@@ -52,12 +52,12 @@
       <th>🌱 We are currently Upto</th>
     </tr>
     <tr>
-      <td style="text-align: left;">1. Business Management Software for Kenyan and Africa at large</td>
+      <td style="text-align: left;">1. Business Management Software for Kenyan and Africa</td>
       <td style="text-align: left;">1. Staying Updated with AI Trends</td>
     </tr>
     <tr>
       <td style="text-align: left;">2. Laser CNC Machine</td>
-      <td style="text-align: left;">2. Build Solution for Kenyans and Africa at Large</td>
+      <td style="text-align: left;">2. Build Solution for Africa</td>
     </tr>
   </table>
  </div>
