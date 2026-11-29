@@ -88,10 +88,14 @@ A **connected fragrance / scent-diffuser** system — app-controlled scheduling,
 > **Stack:** ESP32 firmware · Firebase backend · companion app
 > **Impact:** smart, programmable ambient-scenting for homes and businesses.
 
+### 📲 TillTrail — Smart Default SMS App for Kenya
+A **default SMS app** that does far more than messaging: it reads every **M-Pesa and bank SMS** on the phone and turns them into a live financial picture — **personal and business** transaction analysis that monitors your real financial status from *all* the money moving through your mobile. Everything is processed **on-device**, so your financial data never leaves the phone.
+> **Stack:** React Native (Expo) · native Android default-SMS module · on-device SQLite
+> **Impact:** automatic M-Pesa + bank bookkeeping and financial monitoring for individuals and businesses in Kenya.
+
 <details>
 <summary><b>➕ More products &amp; systems we've built</b></summary>
 
-- **TillTrail** — mobile app that turns M-Pesa &amp; bank SMS into automatic, on-device bookkeeping.
 - **NFC Contact Card Writer** — turns a phone into a self-contained NFC business-card programming station.
 - **Hikvision Access &amp; Attendance** — bridges Hikvision access-control hardware into attendance systems.
 - **Collaborative Approach, HMIS &amp; more** — web platforms for NGOs and health initiatives.
