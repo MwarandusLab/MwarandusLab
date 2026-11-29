@@ -73,10 +73,10 @@ An automated **milk dispensing &amp; vending machine** — card/tag-based self-s
 > **Stack:** Arduino firmware · Node.js + Socket.IO dashboard · RFID
 > **Impact:** unattended, hygienic milk retail for dairies and vendors.
 
-### 🔌 Beba Beggie v3 — EV Charging
-Firmware and electronics for the **Beba Beggie** electric-vehicle charging platform (v3), covering the charge controller board and going-live firmware — part of Kenya's growing **e-mobility** ecosystem.
-> **Stack:** ESP32 firmware · custom charge-controller PCB · wired &amp; wireless charging
-> **Impact:** supports **EV adoption** and local charging infrastructure.
+### 🔌 Beba Beggie v3 — EV Charging &amp; Smart Battery-Swap Lockers
+Firmware and electronics for the **Beba Beggie** e-mobility platform (v3) — covering **both** sides: **EV charging** (wired &amp; wireless) *and* a **smart charging-locker / battery-swap** system with electronically-locked compartments, keypad/QR access and a GSM-connected backend that authorizes every session.
+> **Stack:** ESP32 / STM32 firmware · custom charge-controller PCB · DS2413 electronic locks · SIM800 GSM
+> **Impact:** supports **EV adoption** and local charging &amp; battery-swap infrastructure.
 
 ### 🏋️ Mosaic — Gym Access &amp; Attendance
 A **gym membership, access &amp; attendance** system: RFID/NFC member tags, electromagnetic-lock door control, keyfob provisioning, and **Hikvision** face-recognition integration — so entry and attendance are automatic.
