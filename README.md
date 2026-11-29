@@ -45,12 +45,12 @@ Real systems we've designed, built and shipped — the ones with impact.
 
 ### 🍽️ aebot — Smart Restaurant &amp; Hotel Operating System
 A complete, multi-tenant hospitality platform. A cloud backend streams paid orders over **MQTT** to a fleet of **Raspberry Pi touch tablets** — kitchen, table, reception and waiter devices — each booting straight into its role and syncing order and payment state live. Thermal printing, per-shift logins, and M-Pesa/card payments included.
-> **Stack:** Flutter (flutter-pi) · MQTT over TLS · Django · Raspberry Pi fleet · live at **[aebot.co.ke](https://aebot.co.ke)**
+> **Stack:** Flutter (flutter-pi) · MQTT over TLS · Django · Raspberry Pi fleet
 > **Impact:** runs day-to-day operations for restaurants &amp; hotels end to end.
 
 ### 🏪 Shop Management System
 An **offline-first** desktop POS &amp; business suite for electronics and computer shops that keeps trading through power and internet outages, then syncs across branches when a connection returns. Backed by a licensing, billing and sync server with recurring **M-Pesa** subscriptions.
-> **Stack:** Electron + React · SQLite · Django REST + PostgreSQL · M-Pesa (Daraja) · [shop.mwaranduslabs.com](https://shop.mwaranduslabs.com)
+> **Stack:** Electron + React · SQLite · Django REST + PostgreSQL · M-Pesa (Daraja)
 > **Impact:** reliable point-of-sale for retailers where connectivity can't be assumed.
 
 ### 🦟 VectorCam — AI Mosquito Surveillance *(🇺🇸 partner)*
