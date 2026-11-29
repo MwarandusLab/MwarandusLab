@@ -1,121 +1,128 @@
-# <div align="center">Hi there 👋 Welcome to Mwarandus Lab</div>
-<div  align="justify">Mwarandus Lab is your trusted partner for innovative solutions and we are passionate about leveraging technology to drive meaningful change and deliver exceptional results for our clients. Our dedicated team of professionals combines expertise, creativity, and attention to detail to bring your ideas to life. Whether you're an individual, a startup, or an established business, we have the skills and knowledge to meet your specific needs.
+<!-- ====================== HERO ====================== -->
+<div align="center">
+  <img src="Images/cover1.png" alt="MwarandusLab" width="100%">
 </div>
-<img src="Images/cover1.png" alt="MyLogo" width="100%">
-<table>
-  <tr>
-    <th colspan="2"><h2><b>Services We Offer</b></h2></th>
-  </tr>
-  <tr>
-    <td><b>Website Development</b></td>
-    <td>We specialize in creating engaging and user-friendly websites tailored to your unique requirements. Our experienced web developers utilize the latest technologies and best practices to build responsive, visually stunning, and functional websites that leave a lasting impression.</td>
-  </tr>
-  <tr>
-    <td><b>Project Documentation</b></td>
-    <td>Clear and comprehensive documentation is essential for the success of any project. Our meticulous approach ensures that every aspect of your project is documented accurately, including specifications, workflows, and guidelines. With our documentation services, you can streamline collaboration, facilitate knowledge transfer, and maintain project continuity.</td>
-  </tr>
-  <tr>
-    <td><b>Circuit Design and Simulation</b></td>
-    <td>From simple electronic circuits to complex systems, we excel in designing and simulating circuits to meet your specific objectives. Whether you need a prototype for a new product or a custom circuit for your project, our experts utilize advanced tools and techniques to deliver reliable and efficient solutions.</td>
-  </tr>
-  <tr>
-    <td><b>Payment Integrations for Mpesa</b></td>
-    <td>We understand the importance of seamless payment processing for businesses. With our expertise in integrating Mpesa, we enable you to accept mobile payments securely and efficiently, providing convenience to your customers and enhancing your revenue streams.</td>
-  </tr>
-  <tr>
-    <td><b>Internet of Things (IoT)</b></td>
-    <td>Embrace the power of IoT with our comprehensive IoT solutions. We assist you in leveraging connected devices, sensors, and data analytics to optimize processes, enhance decision-making, and unlock new possibilities for your business. Experience the transformative potential of IoT in your industry.</td>
-  </tr>
-  <tr>
-    <td><b>Bring Your Idea to Life</b></td>
-    <td>Have a brilliant idea but need assistance in turning it into a reality? Our team of experts is here to guide you through every step of the process. From conceptualization and design to prototyping and implementation, we provide comprehensive support to bring your projects to life.</td>
-  </tr>
-  <tr>
-    <td><b>Hardware Repair and Maintenance</b></td>
-    <td>Hardware malfunctions can disrupt productivity and cause significant inconvenience. Our experienced technicians offer reliable hardware repair and maintenance services to keep your equipment running smoothly. We diagnose and resolve issues promptly, ensuring minimal downtime for your business.</td>
-  </tr>
-  <tr>
-    <td><b>Hardware Programming</b></td>
-    <td>Unlock the full potential of your hardware devices with our hardware programming expertise. We specialize in programming microcontrollers, embedded systems, and other hardware components to enable advanced functionality and seamless integration with software applications.</td>
-  </tr>
-  <tr>
-    <td><b>Product Review</b>
-</td>
-    <td>Make informed decisions about technology products with our unbiased and insightful product reviews. Our team thoroughly evaluates and analyzes various products, providing you with comprehensive assessments and recommendations to help you choose the right solutions for your needs.</td>
-  </tr>
-</table>
 
-<div>
-  <table align="left" style="width: 100%;">
-    <tr>
-      <th>🔭 We are Currently Working on</th>
-      <th>🌱 We are currently Upto</th>
-    </tr>
-    <tr>
-      <td style="text-align: left;">1. Business Management Software for Kenyan and Africa</td>
-      <td style="text-align: left;">1. Staying Updated with AI Trends</td>
-    </tr>
-    <tr>
-      <td style="text-align: left;">2. Laser CNC Machine</td>
-      <td style="text-align: left;">2. Build Solution for Africa</td>
-    </tr>
-  </table>
- </div>
-<div style="display: flex; justify-content: space-between;">
-  <p style="text-align: center;">  ✨ Videos of Some the Projects are available at: <a href="https://www.facebook.com/profile.php?id=100066930931043"> Here📻</a></p>
+<h1 align="center">MwarandusLab 🧪</h1>
+
+<div align="center">
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=820&lines=Embedded+Systems+%7C+IoT+%7C+Product+Engineering;From+firmware+and+PCBs+to+web%2C+mobile+%26+the+cloud;Building+real+products+for+Africa+%F0%9F%8C%8D;250%2B+projects+delivered+%E2%80%94+and+counting" alt="Typing SVG">
+  </a>
 </div>
-<p>✨Contact us via: <a href="mailto:info@mwaranduslabs.com">info@mwaranduslabs.com</a></p>
-<p>✨Visit Our Website: <a href="https://www.mwaranduslabs.com" target="_blank">Click</a></p>
 
-<a href="https://u8views.com/github/MwarandusLab"><img src="https://u8views.com/api/v1/github/profiles/122610523/views/day-week-month-total-count.svg"></a>
-### Technologies We have worked with in Hardware
-- [x] `Microcontrollers` -  Arduino, Raspberry Pi, ESP8266, PIC, AVR, etc.
-- [x] `Sensors and Actuators` - Temperature and humidity sensors, motion sensors, proximity sensors, motors, servos, relays, etc
-- [x] `Communication Protocols` - I2C, SPI, UART, Ethernet, USB, MQTT, Bluetooth, Wi-Fi, etc.
-- [x] `Circuit Simulation` -  Proteus and Eagle
-- [x] `Power Electronics` - DC-DC converters, AC-DC converters, voltage regulators, power supplies, etc.
-- [x] `Embedded Systems Programming` - C/C++, Arduino IDE, Raspberry Pi, etc.
-- [x] `Internet of Things (IoT)` - IoT platforms, remote control, etc.
-- [x] `Hardware Debugging and Testing` - Oscilloscopes and multimeters
-### Technologies We have worked with in Software
-- [x] `Version Control` -  Git and GitHub
-- [x] `Web Development` - HTML, CSS, JavaScript, React, Angular, Node.js and Django
-- [x] `Database Systems` - MySQL, PostgreSQL, and SQLite
-### Languages
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,html,css,js,jquery,react,py&perline=21)](https://skillicons.dev)
-### Platform 
-[![My Skills](https://skillicons.dev/icons?i=arduino,raspberrypi,docker,git,gitlab,github,cloudflare,nodejs,django,vscode,wordpress,linux,figma&perline=21)](https://skillicons.dev)
-### Github Stats
-![MwarandusLab's GitHub stats](https://github-readme-stats.vercel.app/api?username=MwarandusLab&count_private=true&theme=synthwave&show_icons=true,prs_merged_percentage)
+<p align="center">
+  <b>A Nairobi-based engineering lab that takes ideas from schematic to shipped product</b> —<br>
+  firmware, electronics, web &amp; mobile apps, and the cloud backends that tie them together.
+</p>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MwarandusLab&langs_count=8&theme=synthwave)](https://github.com/anuraghazra/github-readme-stats)
+<div align="center">
 
-![MwarandusLab's GitHub stats](https://github-readme-stats.vercel.app/api?username=MwarandusLab&commits_year=2026)
+[![Website](https://img.shields.io/badge/Website-mwaranduslabs.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.mwaranduslabs.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kheri_Mwarandu-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](http://www.linkedin.com/in/kheri-mwarandu-9a054319a/)
+[![X](https://img.shields.io/badge/X-@MwarandusLab-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/MwarandusLab)
+[![Email](https://img.shields.io/badge/Email-info@mwaranduslabs.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@mwaranduslabs.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=MwarandusLab&style=for-the-badge&color=6f42c1&label=PROFILE+VIEWS)](https://github.com/MwarandusLab)
 
-<h3 align="left">Let's Connect :handshake:</h3>
-<div align="left">
-<a target="_blank"
-href="http://www.linkedin.com/in/kheri-mwarandu-9a054319a/"><img
-src="https://img.shields.io/badge/-LinkedIn-0077b5?style=for-the-badge&logo=LinkedIn&logoColor=white"></img></a> <a target="_blank"
-href="mailto:info@mwaranduslab.com"><img
-src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white"></img></a> <a target="_blank"
-href="https://twitter.com/MwarandusLab"><img
-src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=Twitter&logoColor=white"></img></a>
-<div/>
+</div>
 
+---
 
+## 👋 About
 
+**MwarandusLab** is a full-stack product-engineering lab led by founder **Mwarandu Kheri Kisia**. We don't stop at one layer of the stack — we design the circuit board, write the firmware that runs on it, build the app people actually touch, and ship the cloud service behind it. That end-to-end reach is how we turn a rough idea into a product running in the field.
 
-<!-- **MwarandusLab/MwarandusLab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MwarandusLab&hide_progress=false&theme=synthwave)](https://github.com/anuraghazra/github-readme-stats)
-Here are some ideas to get you started:
+- 🔧 **Hardware → Cloud, one team** — ESP32 / Raspberry Pi / STM32 firmware, PCB design, Django/Postgres backends, React &amp; React Native / Flutter / Electron front ends.
+- 💳 **Built for the local market** — deep **M-Pesa** integrations, offline-first designs for unreliable power &amp; connectivity, and Wi-Fi/GSM failover.
+- 🚀 **250+ projects delivered** across firmware, web, mobile, PCB design and systems integration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🏆 Flagship Projects
+
+Real systems we've designed, built and shipped — the ones with impact.
+
+### 🍽️ aebot — Smart Restaurant &amp; Hotel Operating System
+A complete, multi-tenant hospitality platform. A cloud backend streams paid orders over **MQTT** to a fleet of **Raspberry Pi touch tablets** — kitchen, table, reception and waiter devices — each booting straight into its role and syncing order and payment state live. Thermal printing, per-shift logins, and M-Pesa/card payments included.
+> **Stack:** Flutter (flutter-pi) · MQTT over TLS · Django · Raspberry Pi fleet · live at **[aebot.co.ke](https://aebot.co.ke)**
+> **Impact:** runs day-to-day operations for restaurants &amp; hotels end to end.
+
+### 🏪 Shop Management System
+An **offline-first** desktop POS &amp; business suite for electronics and computer shops that keeps trading through power and internet outages, then syncs across branches when a connection returns. Backed by a licensing, billing and sync server with recurring **M-Pesa** subscriptions.
+> **Stack:** Electron + React · SQLite · Django REST + PostgreSQL · M-Pesa (Daraja) · [shop.mwaranduslabs.com](https://shop.mwaranduslabs.com)
+> **Impact:** reliable point-of-sale for retailers where connectivity can't be assumed.
+
+### 🦟 VectorCam / OpenVector — AI Mosquito Surveillance *(open hardware)*
+Open-source hardware that turns a smartphone + a 3D-printed lens/light rig into an **AI-enabled mosquito-imaging tool** for malaria vector surveillance — with a full public build guide, bill of materials and printable parts.
+> **Stack:** Open hardware · 3D printing · smartphone imaging · [build-vectorcam.org](https://build-vectorcam.org) · [vectorcam.org](https://vectorcam.org)
+> **Impact:** supports **public-health / malaria vector** monitoring in the field.
+
+### 💧 Borehole Control Panel
+Monitoring &amp; control for **three-phase borehole pumps**: an ESP32-S3 field controller enrolls itself, streams live voltage/current/pump state, and obeys remote start/stop commands — with **Wi-Fi ⇄ GSM** failover and protection thresholds (dry-run, over/under-voltage, overcurrent). Mobile-first dashboard.
+> **Stack:** ESP32-S3 + SIM7670 · Django + PostgreSQL · MQTT/HTTPS
+> **Impact:** protects water-supply &amp; irrigation infrastructure from pump damage and downtime.
+
+### 📲 TillTrail — M-Pesa Bookkeeping, On-Device
+A mobile app that becomes your default SMS app and turns **M-Pesa &amp; bank SMS into automatic, private bookkeeping** — categorised transactions, analytics and insights, all processed on-device so your financial data never leaves the phone.
+> **Stack:** React Native (Expo) · native Android SMS module · on-device SQLite
+> **Impact:** effortless financial record-keeping for traders and small businesses.
+
+<details>
+<summary><b>➕ More products &amp; systems we've built</b></summary>
+
+- **HeatherApp** — mobile trading client with a visual, block-based automated-bot builder.
+- **NFC Contact Card Writer** — turns a phone into a self-contained NFC business-card programming station.
+- **Hikvision Access &amp; Attendance** — bridges Hikvision access-control hardware into gyms, offices and attendance systems.
+- **Smart Electric / Solar Jiko** — connected cooking appliances with companion apps.
+- **Collaborative Approach, HMIS &amp; more** — web platforms for NGOs and health initiatives.
+
+</details>
+
+---
+
+## 🛠️ Tech Stack
+
+**Embedded &amp; Hardware**
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,cpp,c&perline=10" />
+  &nbsp;ESP32 · ESP8266 · STM32 · PIC/AVR · PCB (Proteus, Eagle/KiCad) · MQTT · I²C/SPI/UART · LoRa/GSM
+</p>
+
+**Web, Mobile &amp; Cloud**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,js,ts,react,nodejs,flutter,electron,tailwind,html,css&perline=12" />
+</p>
+
+**Data, Infra &amp; Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,mysql,docker,cloudflare,linux,git,github,figma,vscode&perline=12" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![MwarandusLab's GitHub stats](https://github-readme-stats.vercel.app/api?username=MwarandusLab&count_private=true&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=MwarandusLab&theme=tokyonight&hide_border=true)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MwarandusLab&langs_count=10&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+
+</div>
+
+---
+
+## 🤝 Let's Build Something
+
+Have an idea that spans hardware, software, or both? From a one-off prototype to a production fleet, we take it from concept to shipped.
+
+<div align="center">
+
+[![Website](https://img.shields.io/badge/🌐_Visit_our_site-mwaranduslabs.com-6f42c1?style=for-the-badge)](https://www.mwaranduslabs.com)
+[![Email](https://img.shields.io/badge/✉️_Start_a_project-info@mwaranduslabs.com-D14836?style=for-the-badge)](mailto:info@mwaranduslabs.com)
+[![Project Videos](https://img.shields.io/badge/▶️_Watch_project_videos-Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100066930931043)
+
+</div>
+
+<div align="center"><sub>⚡ Designed, programmed &amp; shipped in Nairobi, Kenya 🇰🇪</sub></div>
