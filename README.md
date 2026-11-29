@@ -35,7 +35,7 @@
 - 🔧 **Hardware → Cloud, one team** — ESP32 / Raspberry Pi / STM32 firmware, PCB design, Django/Postgres backends, React &amp; React Native / Flutter / Electron front ends.
 - 💳 **Built for the local market** — deep **M-Pesa** integrations, offline-first designs for unreliable power &amp; connectivity, and Wi-Fi/GSM failover.
 - 🚀 **250+ projects delivered** across firmware, web, mobile, PCB design and systems integration.
-- 🌍 **International partners** — local production &amp; manufacturing partner for **VectorCam** (🇺🇸 USA) and TEG (thermoelectric generator) R&amp;D partner for **Jikopawa** (🇨🇦 Canada).
+- 🌍 **International partners** — local production &amp; manufacturing partner for **VectorCam** (🇺🇸 USA) and R&amp;D partner for **Jikopawa**'s TEG-powered jiko (🇨🇦 Canada).
 
 ---
 
@@ -58,10 +58,10 @@ We are the **local (Kenya) production &amp; manufacturing partner** for **Vector
 > **Stack:** Open hardware · 3D printing · smartphone imaging · [build-vectorcam.org](https://build-vectorcam.org) · [vectorcam.org](https://vectorcam.org)
 > **Impact:** supports **public-health / malaria vector** monitoring in the field.
 
-### 🔥 Jikopawa — Thermoelectric Generator (TEG) R&amp;D *(🇨🇦 partner)*
-**R&amp;D partner** for **Jikopawa**, a Canadian clean-cooking company. We researched and developed a **thermoelectric generator (TEG)** for their **jiko (cookstove)** — harvesting the stove's waste cooking heat (Seebeck effect) and converting it into usable electricity.
-> **Stack:** Thermoelectric generation (TEG) · heat-harvesting &amp; thermal design · power management
-> **Impact:** turns a cookstove's wasted heat into electricity — powering electronics / charging off the fire itself.
+### 🔥 Jikopawa — TEG-Powered Jiko R&amp;D *(🇨🇦 partner)*
+**R&amp;D partner** for **Jikopawa**, a Canadian clean-cooking company. We ran the research &amp; development on their **jiko (cookstove)** that uses **thermoelectric generators (TEGs)** — focused on **thermal management** and **power monitoring/characterisation under load and no-load** conditions.
+> **Stack:** Thermal management &amp; thermal design · power monitoring (load / no-load) · TEG integration
+> **Impact:** validated a reliable TEG-powered cookstove — stable power behaviour across real cooking conditions.
 
 ### 💧 Borehole Control Panel
 Monitoring &amp; control for **three-phase borehole pumps**: an ESP32-S3 field controller enrolls itself, streams live voltage/current/pump state, and obeys remote start/stop commands — with **Wi-Fi ⇄ GSM** failover and protection thresholds (dry-run, over/under-voltage, overcurrent). Mobile-first dashboard.
