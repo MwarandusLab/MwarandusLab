@@ -35,6 +35,7 @@
 - 🔧 **Hardware → Cloud, one team** — ESP32 / Raspberry Pi / STM32 firmware, PCB design, Django/Postgres backends, React &amp; React Native / Flutter / Electron front ends.
 - 💳 **Built for the local market** — deep **M-Pesa** integrations, offline-first designs for unreliable power &amp; connectivity, and Wi-Fi/GSM failover.
 - 🚀 **250+ projects delivered** across firmware, web, mobile, PCB design and systems integration.
+- 🌍 **International partners** — local production &amp; manufacturing partner for **VectorCam** (🇺🇸 USA) and embedded-engineering partner for **Jikopawa** (🇨🇦 Canada).
 
 ---
 
@@ -52,28 +53,47 @@ An **offline-first** desktop POS &amp; business suite for electronics and comput
 > **Stack:** Electron + React · SQLite · Django REST + PostgreSQL · M-Pesa (Daraja) · [shop.mwaranduslabs.com](https://shop.mwaranduslabs.com)
 > **Impact:** reliable point-of-sale for retailers where connectivity can't be assumed.
 
-### 🦟 VectorCam / OpenVector — AI Mosquito Surveillance *(open hardware)*
-Open-source hardware that turns a smartphone + a 3D-printed lens/light rig into an **AI-enabled mosquito-imaging tool** for malaria vector surveillance — with a full public build guide, bill of materials and printable parts.
+### 🦟 VectorCam — AI Mosquito Surveillance *(🇺🇸 partner)*
+We are the **local (Kenya) production &amp; manufacturing partner** for **VectorCam**, a US team building an **AI-enabled mosquito-imaging tool** — a smartphone + 3D-printed lens/light rig for malaria vector surveillance — backed by a full open build guide, bill of materials and printable parts.
 > **Stack:** Open hardware · 3D printing · smartphone imaging · [build-vectorcam.org](https://build-vectorcam.org) · [vectorcam.org](https://vectorcam.org)
 > **Impact:** supports **public-health / malaria vector** monitoring in the field.
+
+### 🔥 Jikopawa — Smart Clean-Cooking Appliances *(🇨🇦 partner)*
+**Embedded systems engineering partner** for **Jikopawa**, a Canadian clean-cooking company. We build the firmware and electronics behind their **smart electric &amp; solar cookstoves** — connected appliances with companion apps and carbon/emissions validation for cleaner cooking.
+> **Stack:** ESP32 firmware · companion mobile apps · carbon/emissions validation
+> **Impact:** advances **clean cooking** and measurable emissions reduction.
 
 ### 💧 Borehole Control Panel
 Monitoring &amp; control for **three-phase borehole pumps**: an ESP32-S3 field controller enrolls itself, streams live voltage/current/pump state, and obeys remote start/stop commands — with **Wi-Fi ⇄ GSM** failover and protection thresholds (dry-run, over/under-voltage, overcurrent). Mobile-first dashboard.
 > **Stack:** ESP32-S3 + SIM7670 · Django + PostgreSQL · MQTT/HTTPS
 > **Impact:** protects water-supply &amp; irrigation infrastructure from pump damage and downtime.
 
-### 📲 TillTrail — M-Pesa Bookkeeping, On-Device
-A mobile app that becomes your default SMS app and turns **M-Pesa &amp; bank SMS into automatic, private bookkeeping** — categorised transactions, analytics and insights, all processed on-device so your financial data never leaves the phone.
-> **Stack:** React Native (Expo) · native Android SMS module · on-device SQLite
-> **Impact:** effortless financial record-keeping for traders and small businesses.
+### 🐄 Milk Vending System
+An automated **milk dispensing &amp; vending machine** — card/tag-based self-service vending with a real-time monitoring dashboard, user and technician roles, and single- and **dual-tank (Mala)** variants driven by custom Arduino hardware.
+> **Stack:** Arduino firmware · Node.js + Socket.IO dashboard · RFID
+> **Impact:** unattended, hygienic milk retail for dairies and vendors.
+
+### 🔌 Beba Beggie v3 — EV Charging
+Firmware and electronics for the **Beba Beggie** electric-vehicle charging platform (v3), covering the charge controller board and going-live firmware — part of Kenya's growing **e-mobility** ecosystem.
+> **Stack:** ESP32 firmware · custom charge-controller PCB · wired &amp; wireless charging
+> **Impact:** supports **EV adoption** and local charging infrastructure.
+
+### 🏋️ Mosaic — Gym Access &amp; Attendance
+A **gym membership, access &amp; attendance** system: RFID/NFC member tags, electromagnetic-lock door control, keyfob provisioning, and **Hikvision** face-recognition integration — so entry and attendance are automatic.
+> **Stack:** ESP32-S3 · RFID/NFC + maglock · Hikvision integration
+> **Impact:** automated access control and attendance for gyms &amp; facilities.
+
+### 🌸 BeeMultiscent — Smart Scent Diffuser
+A **connected fragrance / scent-diffuser** system — app-controlled scheduling, RFID scent cartridges and cloud sync — built during my time as **CTO of BeeMultiscents**.
+> **Stack:** ESP32 firmware · Firebase backend · companion app
+> **Impact:** smart, programmable ambient-scenting for homes and businesses.
 
 <details>
 <summary><b>➕ More products &amp; systems we've built</b></summary>
 
-- **HeatherApp** — mobile trading client with a visual, block-based automated-bot builder.
+- **TillTrail** — mobile app that turns M-Pesa &amp; bank SMS into automatic, on-device bookkeeping.
 - **NFC Contact Card Writer** — turns a phone into a self-contained NFC business-card programming station.
-- **Hikvision Access &amp; Attendance** — bridges Hikvision access-control hardware into gyms, offices and attendance systems.
-- **Smart Electric / Solar Jiko** — connected cooking appliances with companion apps.
+- **Hikvision Access &amp; Attendance** — bridges Hikvision access-control hardware into attendance systems.
 - **Collaborative Approach, HMIS &amp; more** — web platforms for NGOs and health initiatives.
 
 </details>
